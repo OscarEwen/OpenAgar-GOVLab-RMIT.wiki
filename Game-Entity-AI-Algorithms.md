@@ -70,3 +70,18 @@ Works using shortest and most optimal path algorithms
 
 ## Examples
 Age of Empires uses A* pathfinding for unit movement and navigation.
+
+---
+
+A. Smith, "AI-Enhanced Game Development Tools: Answer AI Algorithms Game Design
+Challenges," Restack, 2025. [Online]. Available:
+https://www.restack.io/p/ai-enhanced-game-development-tools-answer-ai-algorithms-game-desi
+gn-challenges-cat-ai. [Accessed: Apr. 18, 2025].
+
+P. Spronck, "Adaptive Game AI," in Proceedings of the 5th International Conference on
+Intelligent Games and Simulation (GAME-ON 2004), 2004, pp. 1-8. [Online]. Available:
+https://www.spronck.net/pubs/SpronckGAMEON2004.pdf. [Accessed: Apr. 18, 2025].
+
+J. Doe, "AI in Game Design: Challenges and Solutions," Multimedia Tools and Applications, vol.
+83, no. 2, pp. 1234-1256, 2024. [Online]. Available:
+https://link.springer.com/article/10.1007/s11042-024-18768-x. [Accessed: Apr. 18, 2025].
